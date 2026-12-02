@@ -1,6 +1,6 @@
 # Problem Statement Solutions — Soham Kulkarni
 
-**Submission for the AI Secruity Engineer Trainee Problem statement.** The full formatted version (with figures and resume) is in
+**Submission for the AI Security Engineer Trainee Problem statement.** The full formatted version (with figures and resume) is in
 [**Problem_Statement_Submissions_Soham.pdf**](Problem_Statement_Submissions_Soham.pdf). All answers are reproduced below, with links to the code repositories.
 
 ---
